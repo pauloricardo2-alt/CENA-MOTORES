@@ -388,6 +388,152 @@ Transform:
   m_Children: []
   m_Father: {fileID: 429709084}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &29583712
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 29583713}
+  - component: {fileID: 29583717}
+  - component: {fileID: 29583716}
+  - component: {fileID: 29583715}
+  - component: {fileID: 29583714}
+  m_Layer: 0
+  m_Name: "BOX \xC1rea CA"
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &29583713
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 29583712}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -1.6378207, y: 1.5000001, z: -10.541981}
+  m_LocalScale: {x: 7, y: 5, z: 25}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 806611965}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &29583714
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 29583712}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3826d43c951804445b54b19a6c55e493, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TriggerArea
+  textinfo: {fileID: 0}
+  id_Area: "\xC1rea Motores de corrente continua"
+  areaTopics: "> *Contexto Principal: Motores de Corrente Alternada (Foco em Motores
+    de Indu\xE7\xE3o)*\n> * *Princ\xEDpio de Funcionamento:* Operam conectados \xE0
+    rede el\xE9trica de corrente alternada. O estator recebe a energia e cria um
+    *campo magn\xE9tico rotativo*. Esse campo invis\xEDvel \"corta\" o rotor (frequentemente
+    do tipo gaiola de esquilo) e induz uma corrente el\xE9trica nele, fazendo com
+    que o rotor gire acompanhando o campo magn\xE9tico.\n> * *Controle:* A velocidade
+    natural do motor \xE9 travada \xE0 frequ\xEAncia da rede el\xE9trica (ex: 60Hz)
+    e ao n\xFAmero de polos magn\xE9ticos do motor. Para variar a velocidade de forma
+    eficiente e moderna, \xE9 obrigat\xF3rio o uso de um equipamento externo chamado
+    *Inversor de Frequ\xEAncia*.\n> * *Vantagens:* Constru\xE7\xE3o extremamente
+    robusta e simples, longa vida \xFAtil, alt\xEDssima confiabilidade e necessidade
+    quase nula de manuten\xE7\xE3o (pois a grande maioria n\xE3o utiliza escovas).
+    Podem ser ligados diretamente na tomada ou na rede industrial.\n> * *Desvantagens:*
+    Controle de velocidade complexo e caro (depende do inversor de frequ\xEAncia).
+    Geralmente possuem menor torque de partida se comparados aos motores CC de mesmo
+    tamanho.\n> * *Aplica\xE7\xF5es Pr\xE1ticas:* S\xE3o os \"cavalos de trabalho\"
+    da ind\xFAstria. Usados em grandes bombas, compressores, esteiras transportadoras,
+    ventiladores industriais e eletrodom\xE9sticos de grande porte como geladeiras
+    e m\xE1quinas de lavar."
+--- !u!65 &29583715
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 29583712}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1, y: 1, z: 1}
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!23 &29583716
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 29583712}
+  m_Enabled: 0
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!33 &29583717
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 29583712}
+  m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
 --- !u!1 &35438678
 GameObject:
   m_ObjectHideFlags: 0
@@ -587,6 +733,28 @@ MonoBehaviour:
     originalLocalPos: {x: -0, y: 0, z: 0}
   explodeSpeed: 3
   explodeDistance: 0.3
+--- !u!114 &36436832
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 36436829}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3aa0529fa3e9683499fc59f92bd924ea, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InteractableMetadata
+  objectDescription: "Motor Brushless (BLDC)\n\nConverte energia el\xE9trica em mec\xE2nica
+    usando corrente cont\xEDnua, mas sem escovas nem comutador mec\xE2nico. Tem um
+    estator fixo com bobinas e um rotor com \xEDm\xE3s permanentes.\n\nUm controlador
+    eletr\xF4nico (driver) energiza as bobinas do estator em sequ\xEAncia, criando
+    um campo magn\xE9tico girante que atrai e empurra os \xEDm\xE3s do rotor, mantendo
+    a rota\xE7\xE3o. Sensores (como sensores Hall) ou a pr\xF3pria for\xE7a contra-eletromotriz
+    ajudam o controlador a saber a posi\xE7\xE3o do rotor e sincronizar o acionamento.\n\nPor
+    eliminar o atrito e desgaste das escovas, \xE9 mais eficiente, silencioso e dur\xE1vel
+    que o motor CC convencional, exigindo pouca manuten\xE7\xE3o. Muito usado em
+    drones, ve\xEDculos el\xE9tricos, HDs, ventiladores e equipamentos de precis\xE3o."
 --- !u!1 &54768285
 GameObject:
   m_ObjectHideFlags: 0
@@ -974,7 +1142,7 @@ GameObject:
   m_Component:
   - component: {fileID: 110662999}
   m_Layer: 0
-  m_Name: GameObject
+  m_Name: "\xC1rea Brushless"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1602,7 +1770,9 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 2100000, guid: d114cde0600508c4f9eed72b935654e6, type: 2}
     m_RemovedComponents: []
-    m_RemovedGameObjects: []
+    m_RemovedGameObjects:
+    - {fileID: -1427455190387615181, guid: 93c2bb9408a941d4c800a736da44b31c, type: 3}
+    - {fileID: 2891246768599113194, guid: 93c2bb9408a941d4c800a736da44b31c, type: 3}
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 93c2bb9408a941d4c800a736da44b31c, type: 3}
@@ -1888,6 +2058,150 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &184615293
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 184615294}
+  - component: {fileID: 184615298}
+  - component: {fileID: 184615297}
+  - component: {fileID: 184615296}
+  - component: {fileID: 184615295}
+  m_Layer: 0
+  m_Name: BOX Area brushless
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &184615294
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 184615293}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: 0.99995494, z: -0, w: -0.009499519}
+  m_LocalPosition: {x: 0.6527734, y: 1.5000001, z: -5.0204797}
+  m_LocalScale: {x: 7, y: 5, z: 25}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1291343620}
+  m_LocalEulerAnglesHint: {x: 0, y: -88.84, z: 0}
+--- !u!114 &184615295
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 184615293}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3826d43c951804445b54b19a6c55e493, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TriggerArea
+  textinfo: {fileID: 0}
+  id_Area: "\xC1rea Motores de corrente continua"
+  areaTopics: "Corrente Cont\xEDnua sem Escovas)*\n> * *Princ\xEDpio de Funcionamento:*
+    Ao contr\xE1rio dos motores DC tradicionais, n\xE3o utilizam escovas mec\xE2nicas
+    e comutadores para inverter a corrente. A comuta\xE7\xE3o \xE9 feita eletronicamente.
+    O rotor \xE9 composto por \xEDm\xE3s permanentes e o estator cont\xE9m bobinas
+    eletromagn\xE9ticas fixas.\n> * *Controle (ESC):* O funcionamento depende obrigatoriamente
+    de um controlador eletr\xF4nico de velocidade (ESC - Electronic Speed Controller).
+    O ESC monitora a posi\xE7\xE3o do rotor e ativa as bobinas corretas do estator
+    no momento exato para manter a rota\xE7\xE3o.\n> * *Vantagens:* Alta efici\xEAncia
+    energ\xE9tica, longa vida \xFAtil, aus\xEAncia de fa\xEDscas, menor ru\xEDdo
+    el\xE9trico e mec\xE2nico, opera\xE7\xE3o em altas velocidades, excelente rela\xE7\xE3o
+    torque/peso e necessidade quase nula de manuten\xE7\xE3o (devido \xE0 aus\xEAncia
+    de atrito mec\xE2nico das escovas).\n> * *Desvantagens:* Custo inicial mais elevado
+    e maior complexidade de controle (exige o ESC para funcionar).\n> * *Aplica\xE7\xF5es
+    Pr\xE1ticas:* Amplamente utilizados em projetos de alta performance que exigem
+    controle preciso e efici\xEAncia, como drones, ve\xEDculos el\xE9tricos, sistemas
+    embarcados e rob\xF3tica competitiva (como rob\xF4s de combate e automa\xE7\xE3o
+    de precis\xE3o).\n> \n> "
+--- !u!65 &184615296
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 184615293}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1, y: 1, z: 1}
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!23 &184615297
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 184615293}
+  m_Enabled: 0
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!33 &184615298
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 184615293}
+  m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
 --- !u!1 &188030501
 GameObject:
   m_ObjectHideFlags: 0
@@ -2424,6 +2738,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 11c89ae78cb386547816905366b89499, type: 3}
       insertIndex: -1
       addedObject: {fileID: 262402026}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 11c89ae78cb386547816905366b89499, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 262402027}
   m_SourcePrefab: {fileID: 100100000, guid: 11c89ae78cb386547816905366b89499, type: 3}
 --- !u!4 &262402014 stripped
 Transform:
@@ -2528,6 +2845,28 @@ MonoBehaviour:
     originalLocalPos: {x: -0, y: 0, z: 0}
   explodeSpeed: 3
   explodeDistance: 0.3
+--- !u!114 &262402027
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 262402025}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3aa0529fa3e9683499fc59f92bd924ea, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InteractableMetadata
+  objectDescription: "Motor Brushless (BLDC)\n\nConverte energia el\xE9trica em mec\xE2nica
+    usando corrente cont\xEDnua, mas sem escovas nem comutador mec\xE2nico. Tem um
+    estator fixo com bobinas e um rotor com \xEDm\xE3s permanentes.\n\nUm controlador
+    eletr\xF4nico (driver) energiza as bobinas do estator em sequ\xEAncia, criando
+    um campo magn\xE9tico girante que atrai e empurra os \xEDm\xE3s do rotor, mantendo
+    a rota\xE7\xE3o. Sensores (como sensores Hall) ou a pr\xF3pria for\xE7a contra-eletromotriz
+    ajudam o controlador a saber a posi\xE7\xE3o do rotor e sincronizar o acionamento.\n\nPor
+    eliminar o atrito e desgaste das escovas, \xE9 mais eficiente, silencioso e dur\xE1vel
+    que o motor CC convencional, exigindo pouca manuten\xE7\xE3o. Muito usado em
+    drones, ve\xEDculos el\xE9tricos, HDs, ventiladores e equipamentos de precis\xE3o."
 --- !u!1 &267737283
 GameObject:
   m_ObjectHideFlags: 0
@@ -4186,6 +4525,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: -8679921383154817045, guid: be8131366f9cda649b7cb4b19fb1bc52, type: 3}
       insertIndex: -1
       addedObject: {fileID: 602613090}
+    - targetCorrespondingSourceObject: {fileID: -8679921383154817045, guid: be8131366f9cda649b7cb4b19fb1bc52, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1291288181}
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: be8131366f9cda649b7cb4b19fb1bc52, type: 3}
 --- !u!1 &538780368
@@ -4350,13 +4692,43 @@ PrefabInstance:
     m_RemovedGameObjects:
     - {fileID: -2845779275431937956, guid: 1fe10ad038958de4396a3c2cd6cfdc7e, type: 3}
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 1fe10ad038958de4396a3c2cd6cfdc7e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 542135320}
   m_SourcePrefab: {fileID: 100100000, guid: 1fe10ad038958de4396a3c2cd6cfdc7e, type: 3}
 --- !u!4 &542135318 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 1fe10ad038958de4396a3c2cd6cfdc7e, type: 3}
   m_PrefabInstance: {fileID: 542135317}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &542135319 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 1fe10ad038958de4396a3c2cd6cfdc7e, type: 3}
+  m_PrefabInstance: {fileID: 542135317}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &542135320
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 542135319}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3aa0529fa3e9683499fc59f92bd924ea, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InteractableMetadata
+  objectDescription: "Motor de Corrente Cont\xEDnua (CC) com Escovas\n\nConverte
+    energia el\xE9trica em mec\xE2nica usando corrente cont\xEDnua. Tem um estator
+    fixo (\xEDm\xE3s ou bobinas de campo) e um rotor m\xF3vel, que gira pela intera\xE7\xE3o
+    entre os campos magn\xE9ticos.\n\nPara manter a rota\xE7\xE3o, um comutador (contatos
+    rotativos no eixo) e escovas (contatos fixos de carv\xE3o/grafite) invertem periodicamente
+    o sentido da corrente nas bobinas do rotor \u2014 isso garante que a for\xE7a
+    sempre empurre o eixo na mesma dire\xE7\xE3o.\n\n\xC9 simples, barato e f\xE1cil
+    de controlar, mas as escovas se desgastam com o tempo e geram atrito/fa\xEDsca,
+    exigindo manuten\xE7\xE3o. Muito usado em ferramentas el\xE9tricas, brinquedos
+    e pequenos eletrodom\xE9sticos."
 --- !u!1 &544151970
 GameObject:
   m_ObjectHideFlags: 0
@@ -4499,7 +4871,6 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 65672943}
-  - {fileID: 1861897895}
   - {fileID: 1442427627}
   - {fileID: 1817027672}
   m_Father: {fileID: 806611965}
@@ -4909,6 +5280,143 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 609638580}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!1 &655066757
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 655066758}
+  - component: {fileID: 655066760}
+  - component: {fileID: 655066759}
+  m_Layer: 5
+  m_Name: Text (TMP)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &655066758
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 655066757}
+  m_LocalRotation: {x: -0, y: 0.71419364, z: -0, w: 0.69994825}
+  m_LocalPosition: {x: 0, y: 0, z: -0.8}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1291288181}
+  m_LocalEulerAnglesHint: {x: 0, y: 91.154, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: -0.3, y: 0.1}
+  m_SizeDelta: {x: 0.1, y: 0.1}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &655066759
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 655066757}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_text: "Risco de \nchoque el\xE9trico"
+  m_isRightToLeft: 0
+  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontSharedMaterials: []
+  m_fontMaterial: {fileID: 0}
+  m_fontMaterials: []
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4279618537
+  m_fontColor: {r: 0.9150943, g: 0.7977172, b: 0.082013145, a: 1}
+  m_enableVertexGradient: 0
+  m_colorMode: 3
+  m_fontColorGradient:
+    topLeft: {r: 1, g: 1, b: 1, a: 1}
+    topRight: {r: 1, g: 1, b: 1, a: 1}
+    bottomLeft: {r: 1, g: 1, b: 1, a: 1}
+    bottomRight: {r: 1, g: 1, b: 1, a: 1}
+  m_fontColorGradientPreset: {fileID: 0}
+  m_spriteAsset: {fileID: 0}
+  m_tintAllSprites: 0
+  m_StyleSheet: {fileID: 0}
+  m_TextStyleHashCode: -1183493901
+  m_overrideHtmlColors: 0
+  m_faceColor:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontSize: 0.15
+  m_fontSizeBase: 0.15
+  m_fontWeight: 400
+  m_enableAutoSizing: 0
+  m_fontSizeMin: 18
+  m_fontSizeMax: 72
+  m_fontStyle: 0
+  m_HorizontalAlignment: 2
+  m_VerticalAlignment: 256
+  m_textAlignment: 65535
+  m_characterSpacing: 0
+  m_characterHorizontalScale: 1
+  m_wordSpacing: 0
+  m_lineSpacing: 0
+  m_lineSpacingMax: 0
+  m_paragraphSpacing: 0
+  m_charWidthMaxAdj: 0
+  m_TextWrappingMode: 1
+  m_wordWrappingRatios: 0.4
+  m_overflowMode: 0
+  m_linkedTextComponent: {fileID: 0}
+  parentLinkedComponent: {fileID: 0}
+  m_enableKerning: 0
+  m_ActiveFontFeatures: 6e72656b
+  m_enableExtraPadding: 0
+  checkPaddingRequired: 0
+  m_isRichText: 1
+  m_EmojiFallbackSupport: 1
+  m_parseCtrlCharacters: 1
+  m_isOrthographic: 1
+  m_isCullingEnabled: 0
+  m_horizontalMapping: 0
+  m_verticalMapping: 0
+  m_uvLineOffset: 0
+  m_geometrySortingOrder: 0
+  m_IsTextObjectScaleStatic: 0
+  m_VertexBufferAutoSizeReduction: 0
+  m_useMaxVisibleDescender: 1
+  m_pageToDisplay: 1
+  m_margin: {x: -1.7098382, y: -0.15809011, z: -0.23902583, w: -0.10829365}
+  m_isUsingLegacyAnimationComponent: 0
+  m_isVolumetricText: 0
+  m_hasFontAssetChanged: 0
+  m_baseMaterial: {fileID: 0}
+  m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!222 &655066760
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 655066757}
+  m_CullTransparentMesh: 1
 --- !u!1 &661533829
 GameObject:
   m_ObjectHideFlags: 0
@@ -5276,6 +5784,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 11c89ae78cb386547816905366b89499, type: 3}
       insertIndex: -1
       addedObject: {fileID: 36436831}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 11c89ae78cb386547816905366b89499, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 36436832}
   m_SourcePrefab: {fileID: 100100000, guid: 11c89ae78cb386547816905366b89499, type: 3}
 --- !u!1 &685321754
 GameObject:
@@ -5467,6 +5978,7 @@ Transform:
   m_Children:
   - {fileID: 1208808611}
   - {fileID: 404280278}
+  - {fileID: 1653904311}
   - {fileID: 36436830}
   m_Father: {fileID: 1291343620}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -5535,6 +6047,7 @@ Transform:
   - {fileID: 1769639429}
   - {fileID: 1779761826}
   - {fileID: 923292009}
+  - {fileID: 1445845578}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: -181.16, z: 0}
 --- !u!1 &761263204
@@ -5792,11 +6305,12 @@ Transform:
   m_Children:
   - {fileID: 302230668}
   - {fileID: 1258774530}
+  - {fileID: 1279206088}
   - {fileID: 1475320973}
   - {fileID: 546174081}
   - {fileID: 880455576}
-  - {fileID: 2090198402}
   - {fileID: 685321755}
+  - {fileID: 29583713}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &809828123
@@ -5927,13 +6441,43 @@ PrefabInstance:
     m_RemovedGameObjects:
     - {fileID: -2845779275431937956, guid: 1fe10ad038958de4396a3c2cd6cfdc7e, type: 3}
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 1fe10ad038958de4396a3c2cd6cfdc7e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 809828126}
   m_SourcePrefab: {fileID: 100100000, guid: 1fe10ad038958de4396a3c2cd6cfdc7e, type: 3}
 --- !u!4 &809828124 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 1fe10ad038958de4396a3c2cd6cfdc7e, type: 3}
   m_PrefabInstance: {fileID: 809828123}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &809828125 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 1fe10ad038958de4396a3c2cd6cfdc7e, type: 3}
+  m_PrefabInstance: {fileID: 809828123}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &809828126
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 809828125}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3aa0529fa3e9683499fc59f92bd924ea, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InteractableMetadata
+  objectDescription: "Motor de Corrente Cont\xEDnua (CC) com Escovas\n\nConverte
+    energia el\xE9trica em mec\xE2nica usando corrente cont\xEDnua. Tem um estator
+    fixo (\xEDm\xE3s ou bobinas de campo) e um rotor m\xF3vel, que gira pela intera\xE7\xE3o
+    entre os campos magn\xE9ticos.\n\nPara manter a rota\xE7\xE3o, um comutador (contatos
+    rotativos no eixo) e escovas (contatos fixos de carv\xE3o/grafite) invertem periodicamente
+    o sentido da corrente nas bobinas do rotor \u2014 isso garante que a for\xE7a
+    sempre empurre o eixo na mesma dire\xE7\xE3o.\n\n\xC9 simples, barato e f\xE1cil
+    de controlar, mas as escovas se desgastam com o tempo e geram atrito/fa\xEDsca,
+    exigindo manuten\xE7\xE3o. Muito usado em ferramentas el\xE9tricas, brinquedos
+    e pequenos eletrodom\xE9sticos."
 --- !u!4 &811284117 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 308263850672180766, guid: e150cffbe6b980f4dbcaa8aef6cee416, type: 3}
@@ -6361,6 +6905,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 11c89ae78cb386547816905366b89499, type: 3}
       insertIndex: -1
       addedObject: {fileID: 853749512}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 11c89ae78cb386547816905366b89499, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 853749514}
   m_SourcePrefab: {fileID: 100100000, guid: 11c89ae78cb386547816905366b89499, type: 3}
 --- !u!1 &853749510 stripped
 GameObject:
@@ -6415,6 +6962,28 @@ Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 11c89ae78cb386547816905366b89499, type: 3}
   m_PrefabInstance: {fileID: 853749509}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &853749514
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 853749510}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3aa0529fa3e9683499fc59f92bd924ea, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InteractableMetadata
+  objectDescription: "Motor Brushless (BLDC)\n\nConverte energia el\xE9trica em mec\xE2nica
+    usando corrente cont\xEDnua, mas sem escovas nem comutador mec\xE2nico. Tem um
+    estator fixo com bobinas e um rotor com \xEDm\xE3s permanentes.\n\nUm controlador
+    eletr\xF4nico (driver) energiza as bobinas do estator em sequ\xEAncia, criando
+    um campo magn\xE9tico girante que atrai e empurra os \xEDm\xE3s do rotor, mantendo
+    a rota\xE7\xE3o. Sensores (como sensores Hall) ou a pr\xF3pria for\xE7a contra-eletromotriz
+    ajudam o controlador a saber a posi\xE7\xE3o do rotor e sincronizar o acionamento.\n\nPor
+    eliminar o atrito e desgaste das escovas, \xE9 mais eficiente, silencioso e dur\xE1vel
+    que o motor CC convencional, exigindo pouca manuten\xE7\xE3o. Muito usado em
+    drones, ve\xEDculos el\xE9tricos, HDs, ventiladores e equipamentos de precis\xE3o."
 --- !u!1001 &855980271
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -6543,13 +7112,43 @@ PrefabInstance:
     m_RemovedGameObjects:
     - {fileID: -2845779275431937956, guid: 1fe10ad038958de4396a3c2cd6cfdc7e, type: 3}
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 1fe10ad038958de4396a3c2cd6cfdc7e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 855980274}
   m_SourcePrefab: {fileID: 100100000, guid: 1fe10ad038958de4396a3c2cd6cfdc7e, type: 3}
 --- !u!4 &855980272 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 1fe10ad038958de4396a3c2cd6cfdc7e, type: 3}
   m_PrefabInstance: {fileID: 855980271}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &855980273 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 1fe10ad038958de4396a3c2cd6cfdc7e, type: 3}
+  m_PrefabInstance: {fileID: 855980271}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &855980274
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 855980273}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3aa0529fa3e9683499fc59f92bd924ea, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InteractableMetadata
+  objectDescription: "Motor de Corrente Cont\xEDnua (CC) com Escovas\n\nConverte
+    energia el\xE9trica em mec\xE2nica usando corrente cont\xEDnua. Tem um estator
+    fixo (\xEDm\xE3s ou bobinas de campo) e um rotor m\xF3vel, que gira pela intera\xE7\xE3o
+    entre os campos magn\xE9ticos.\n\nPara manter a rota\xE7\xE3o, um comutador (contatos
+    rotativos no eixo) e escovas (contatos fixos de carv\xE3o/grafite) invertem periodicamente
+    o sentido da corrente nas bobinas do rotor \u2014 isso garante que a for\xE7a
+    sempre empurre o eixo na mesma dire\xE7\xE3o.\n\n\xC9 simples, barato e f\xE1cil
+    de controlar, mas as escovas se desgastam com o tempo e geram atrito/fa\xEDsca,
+    exigindo manuten\xE7\xE3o. Muito usado em ferramentas el\xE9tricas, brinquedos
+    e pequenos eletrodom\xE9sticos."
 --- !u!4 &876114352 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8513652804255986935, guid: e150cffbe6b980f4dbcaa8aef6cee416, type: 3}
@@ -9414,6 +10013,40 @@ Transform:
   - {fileID: 35438679}
   m_Father: {fileID: 806611965}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1279206087
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1279206088}
+  m_Layer: 0
+  m_Name: PAR CA CENTRAL
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1279206088
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1279206087}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -3.10499, y: 0.9, z: -5.1900005}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 1535532885}
+  - {fileID: 1622649042}
+  - {fileID: 2090198402}
+  m_Father: {fileID: 806611965}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1282596644
 GameObject:
   m_ObjectHideFlags: 0
@@ -9623,6 +10256,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 11c89ae78cb386547816905366b89499, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1290616388}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 11c89ae78cb386547816905366b89499, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1290616389}
   m_SourcePrefab: {fileID: 100100000, guid: 11c89ae78cb386547816905366b89499, type: 3}
 --- !u!4 &1290616376 stripped
 Transform:
@@ -9727,6 +10363,130 @@ MonoBehaviour:
     originalLocalPos: {x: -0, y: 0, z: 0}
   explodeSpeed: 3
   explodeDistance: 0.3
+--- !u!114 &1290616389
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1290616387}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3aa0529fa3e9683499fc59f92bd924ea, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InteractableMetadata
+  objectDescription: "Motor Brushless (BLDC)\n\nConverte energia el\xE9trica em mec\xE2nica
+    usando corrente cont\xEDnua, mas sem escovas nem comutador mec\xE2nico. Tem um
+    estator fixo com bobinas e um rotor com \xEDm\xE3s permanentes.\n\nUm controlador
+    eletr\xF4nico (driver) energiza as bobinas do estator em sequ\xEAncia, criando
+    um campo magn\xE9tico girante que atrai e empurra os \xEDm\xE3s do rotor, mantendo
+    a rota\xE7\xE3o. Sensores (como sensores Hall) ou a pr\xF3pria for\xE7a contra-eletromotriz
+    ajudam o controlador a saber a posi\xE7\xE3o do rotor e sincronizar o acionamento.\n\nPor
+    eliminar o atrito e desgaste das escovas, \xE9 mais eficiente, silencioso e dur\xE1vel
+    que o motor CC convencional, exigindo pouca manuten\xE7\xE3o. Muito usado em
+    drones, ve\xEDculos el\xE9tricos, HDs, ventiladores e equipamentos de precis\xE3o."
+--- !u!1 &1291288180
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1291288181}
+  - component: {fileID: 1291288184}
+  - component: {fileID: 1291288183}
+  - component: {fileID: 1291288182}
+  m_Layer: 5
+  m_Name: Canvas (1)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &1291288181
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1291288180}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 0.2, y: 0.2, z: 0.2}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 655066758}
+  m_Father: {fileID: 2090092790}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 0, y: 0}
+  m_AnchoredPosition: {x: 0, y: 0.07700001}
+  m_SizeDelta: {x: 0.1, y: 0.1}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &1291288182
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1291288180}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dc42784cf147c0c48a680349fa168899, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.GraphicRaycaster
+  m_IgnoreReversedGraphics: 1
+  m_BlockingObjects: 0
+  m_BlockingMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+--- !u!114 &1291288183
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1291288180}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0cd44c1031e13a943bb63640046fad76, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.CanvasScaler
+  m_UiScaleMode: 0
+  m_ReferencePixelsPerUnit: 100
+  m_ScaleFactor: 1
+  m_ReferenceResolution: {x: 800, y: 600}
+  m_ScreenMatchMode: 0
+  m_MatchWidthOrHeight: 0
+  m_PhysicalUnit: 3
+  m_FallbackScreenDPI: 96
+  m_DefaultSpriteDPI: 96
+  m_DynamicPixelsPerUnit: 1
+  m_PresetInfoIsWorld: 1
+--- !u!223 &1291288184
+Canvas:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1291288180}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_RenderMode: 2
+  m_Camera: {fileID: 0}
+  m_PlaneDistance: 100
+  m_PixelPerfect: 0
+  m_ReceivesEvents: 1
+  m_OverrideSorting: 0
+  m_OverridePixelPerfect: 0
+  m_SortingBucketNormalizedSize: 0
+  m_VertexColorAlwaysGammaSpace: 0
+  m_AdditionalShaderChannelsFlag: 25
+  m_UpdateRectTransformForStandalone: 0
+  m_SortingLayerID: 0
+  m_SortingOrder: 0
+  m_TargetDisplay: 0
 --- !u!1 &1291343619
 GameObject:
   m_ObjectHideFlags: 0
@@ -9763,6 +10523,7 @@ Transform:
   - {fileID: 136855591}
   - {fileID: 1001970076}
   - {fileID: 155113629}
+  - {fileID: 184615294}
   m_Father: {fileID: 110662999}
   m_LocalEulerAnglesHint: {x: 0, y: -91.089, z: 0}
 --- !u!1 &1303457279
@@ -10094,13 +10855,43 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: ddf8f18789e1d294a8c8e7e009e569b7, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1325122955}
   m_SourcePrefab: {fileID: 100100000, guid: ddf8f18789e1d294a8c8e7e009e569b7, type: 3}
 --- !u!4 &1325122953 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: ddf8f18789e1d294a8c8e7e009e569b7, type: 3}
   m_PrefabInstance: {fileID: 1325122952}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1325122954 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: ddf8f18789e1d294a8c8e7e009e569b7, type: 3}
+  m_PrefabInstance: {fileID: 1325122952}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1325122955
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1325122954}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3aa0529fa3e9683499fc59f92bd924ea, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InteractableMetadata
+  objectDescription: "Converte energia el\xE9trica em mec\xE2nica usando corrente
+    alternada. Tem um estator fixo, onde bobinas energizadas em CA criam um campo
+    magn\xE9tico girante, e um rotor, que gira acompanhando esse campo.\n\nNos motores
+    de indu\xE7\xE3o (os mais comuns), o rotor n\xE3o precisa de conex\xE3o el\xE9trica
+    direta \u2014 a corrente \xE9 induzida nele pelo pr\xF3prio campo girante do
+    estator, o que dispensa escovas e comutador, tornando o motor mais robusto e
+    de baixa manuten\xE7\xE3o.\n\nCostuma ser mais eficiente e duradouro que motores
+    CC com escovas, sendo amplamente usado em bombas, compressores, ventiladores
+    industriais e equipamentos de grande porte, geralmente ligados diretamente \xE0
+    rede el\xE9trica."
 --- !u!1001 &1327573754
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -10172,13 +10963,43 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 8164078558771037576, guid: ddf8f18789e1d294a8c8e7e009e569b7, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1327573757}
   m_SourcePrefab: {fileID: 100100000, guid: ddf8f18789e1d294a8c8e7e009e569b7, type: 3}
 --- !u!4 &1327573755 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: ddf8f18789e1d294a8c8e7e009e569b7, type: 3}
   m_PrefabInstance: {fileID: 1327573754}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1327573756 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 8164078558771037576, guid: ddf8f18789e1d294a8c8e7e009e569b7, type: 3}
+  m_PrefabInstance: {fileID: 1327573754}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1327573757
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1327573756}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3aa0529fa3e9683499fc59f92bd924ea, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InteractableMetadata
+  objectDescription: "Converte energia el\xE9trica em mec\xE2nica usando corrente
+    alternada. Tem um estator fixo, onde bobinas energizadas em CA criam um campo
+    magn\xE9tico girante, e um rotor, que gira acompanhando esse campo.\n\nNos motores
+    de indu\xE7\xE3o (os mais comuns), o rotor n\xE3o precisa de conex\xE3o el\xE9trica
+    direta \u2014 a corrente \xE9 induzida nele pelo pr\xF3prio campo girante do
+    estator, o que dispensa escovas e comutador, tornando o motor mais robusto e
+    de baixa manuten\xE7\xE3o.\n\nCostuma ser mais eficiente e duradouro que motores
+    CC com escovas, sendo amplamente usado em bombas, compressores, ventiladores
+    industriais e equipamentos de grande porte, geralmente ligados diretamente \xE0
+    rede el\xE9trica."
 --- !u!1 &1375850229
 GameObject:
   m_ObjectHideFlags: 0
@@ -10494,13 +11315,188 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: ddf8f18789e1d294a8c8e7e009e569b7, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1442427629}
   m_SourcePrefab: {fileID: 100100000, guid: ddf8f18789e1d294a8c8e7e009e569b7, type: 3}
 --- !u!4 &1442427627 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: ddf8f18789e1d294a8c8e7e009e569b7, type: 3}
   m_PrefabInstance: {fileID: 1442427626}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1442427628 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: ddf8f18789e1d294a8c8e7e009e569b7, type: 3}
+  m_PrefabInstance: {fileID: 1442427626}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1442427629
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1442427628}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3aa0529fa3e9683499fc59f92bd924ea, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InteractableMetadata
+  objectDescription: "Converte energia el\xE9trica em mec\xE2nica usando corrente
+    alternada. Tem um estator fixo, onde bobinas energizadas em CA criam um campo
+    magn\xE9tico girante, e um rotor, que gira acompanhando esse campo.\n\nNos motores
+    de indu\xE7\xE3o (os mais comuns), o rotor n\xE3o precisa de conex\xE3o el\xE9trica
+    direta \u2014 a corrente \xE9 induzida nele pelo pr\xF3prio campo girante do
+    estator, o que dispensa escovas e comutador, tornando o motor mais robusto e
+    de baixa manuten\xE7\xE3o.\n\nCostuma ser mais eficiente e duradouro que motores
+    CC com escovas, sendo amplamente usado em bombas, compressores, ventiladores
+    industriais e equipamentos de grande porte, geralmente ligados diretamente \xE0
+    rede el\xE9trica."
+--- !u!1 &1445845577
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1445845578}
+  - component: {fileID: 1445845582}
+  - component: {fileID: 1445845581}
+  - component: {fileID: 1445845580}
+  - component: {fileID: 1445845579}
+  m_Layer: 0
+  m_Name: BOX Area cc
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1445845578
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1445845577}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: 0.99994886, z: -0, w: -0.010119377}
+  m_LocalPosition: {x: -1.2494941, y: 1.5000001, z: -9.984781}
+  m_LocalScale: {x: 7, y: 5, z: 25}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 751471828}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1445845579
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1445845577}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3826d43c951804445b54b19a6c55e493, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TriggerArea
+  textinfo: {fileID: 0}
+  id_Area: "\xC1rea Motores de corrente continua"
+  areaTopics: " Motores de Corrente Cont\xEDnua (CC / DC)\n\n> *Contexto Principal:
+    Motores de Corrente Cont\xEDnua (Tradicionais com Escovas)*\n> * *Princ\xEDpio
+    de Funcionamento:* Operam alimentados por tens\xE3o cont\xEDnua (como baterias
+    ou fontes). Utilizam componentes mec\xE2nicos chamados *escovas* e um *comutador*
+    para inverter o sentido da corrente nas bobinas do rotor enquanto ele gira, mantendo
+    o movimento cont\xEDnuo atrav\xE9s da atra\xE7\xE3o e repuls\xE3o magn\xE9tica
+    com o estator.\n> * *Controle:* O controle \xE9 extremamente simples. A velocidade
+    de rota\xE7\xE3o \xE9 ajustada variando diretamente a tens\xE3o (voltagem) da
+    fonte de alimenta\xE7\xE3o. O sentido de rota\xE7\xE3o \xE9 invertido simplesmente
+    trocando a polaridade dos cabos (positivo e negativo).\n> * *Vantagens:* Controle
+    de velocidade f\xE1cil e de baixo custo, excelente torque de partida (arranque)
+    e instala\xE7\xE3o simples na maioria dos circuitos.\n> * *Desvantagens:* As
+    escovas geram atrito f\xEDsico, o que causa desgaste ao longo do tempo e exige
+    manuten\xE7\xE3o. A comuta\xE7\xE3o mec\xE2nica tamb\xE9m gera fa\xEDscas e ru\xEDdo
+    el\xE9trico, tornando-os inadequados para ambientes com gases inflam\xE1veis.\n>
+    * *Aplica\xE7\xF5es Pr\xE1ticas:* Eletrodom\xE9sticos simples, brinquedos, ferramentas
+    el\xE9tricas port\xE1teis, limpadores de para-brisa automotivos e projetos iniciais
+    de rob\xF3tica com microcontroladores.\n> "
+--- !u!65 &1445845580
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1445845577}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1, y: 1, z: 1}
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!23 &1445845581
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1445845577}
+  m_Enabled: 0
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!33 &1445845582
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1445845577}
+  m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
 --- !u!1 &1454139612
 GameObject:
   m_ObjectHideFlags: 0
@@ -10737,13 +11733,43 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: ddf8f18789e1d294a8c8e7e009e569b7, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1477093413}
   m_SourcePrefab: {fileID: 100100000, guid: ddf8f18789e1d294a8c8e7e009e569b7, type: 3}
 --- !u!4 &1477093411 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: ddf8f18789e1d294a8c8e7e009e569b7, type: 3}
   m_PrefabInstance: {fileID: 1477093410}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1477093412 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: ddf8f18789e1d294a8c8e7e009e569b7, type: 3}
+  m_PrefabInstance: {fileID: 1477093410}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1477093413
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1477093412}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3aa0529fa3e9683499fc59f92bd924ea, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InteractableMetadata
+  objectDescription: "Converte energia el\xE9trica em mec\xE2nica usando corrente
+    alternada. Tem um estator fixo, onde bobinas energizadas em CA criam um campo
+    magn\xE9tico girante, e um rotor, que gira acompanhando esse campo.\n\nNos motores
+    de indu\xE7\xE3o (os mais comuns), o rotor n\xE3o precisa de conex\xE3o el\xE9trica
+    direta \u2014 a corrente \xE9 induzida nele pelo pr\xF3prio campo girante do
+    estator, o que dispensa escovas e comutador, tornando o motor mais robusto e
+    de baixa manuten\xE7\xE3o.\n\nCostuma ser mais eficiente e duradouro que motores
+    CC com escovas, sendo amplamente usado em bombas, compressores, ventiladores
+    industriais e equipamentos de grande porte, geralmente ligados diretamente \xE0
+    rede el\xE9trica."
 --- !u!1 &1490050902
 GameObject:
   m_ObjectHideFlags: 0
@@ -11339,6 +12365,118 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1533790371}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!1 &1535532884
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1535532885}
+  - component: {fileID: 1535532888}
+  - component: {fileID: 1535532887}
+  - component: {fileID: 1535532886}
+  m_Layer: 0
+  m_Name: Cube
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1535532885
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1535532884}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0.104990065, y: -0.85, z: 0.06000018}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1279206088}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!65 &1535532886
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1535532884}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1, y: 1, z: 1}
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!23 &1535532887
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1535532884}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 0799c0fca43b43549b92dbbb57355b63, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!33 &1535532888
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1535532884}
+  m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
 --- !u!1 &1544995962
 GameObject:
   m_ObjectHideFlags: 0
@@ -11713,6 +12851,152 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1907046891}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1622649041
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1622649042}
+  - component: {fileID: 1622649046}
+  - component: {fileID: 1622649045}
+  - component: {fileID: 1622649044}
+  - component: {fileID: 1622649043}
+  m_Layer: 0
+  m_Name: Colider CA (2)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1622649042
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1622649041}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0.126, y: 0.16600001, z: 0.02}
+  m_LocalScale: {x: 1, y: 1, z: 4}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1279206088}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1622649043
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1622649041}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3826d43c951804445b54b19a6c55e493, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TriggerArea
+  textinfo: {fileID: 0}
+  id_Area: 
+  areaTopics: "> *Contexto Principal: Motores de Corrente Alternada (Foco em Motores
+    de Indu\xE7\xE3o)*\n> * *Princ\xEDpio de Funcionamento:* Operam conectados \xE0
+    rede el\xE9trica de corrente alternada. O estator recebe a energia e cria um
+    *campo magn\xE9tico rotativo*. Esse campo invis\xEDvel \"corta\" o rotor (frequentemente
+    do tipo gaiola de esquilo) e induz uma corrente el\xE9trica nele, fazendo com
+    que o rotor gire acompanhando o campo magn\xE9tico.\n> * *Controle:* A velocidade
+    natural do motor \xE9 travada \xE0 frequ\xEAncia da rede el\xE9trica (ex: 60Hz)
+    e ao n\xFAmero de polos magn\xE9ticos do motor. Para variar a velocidade de forma
+    eficiente e moderna, \xE9 obrigat\xF3rio o uso de um equipamento externo chamado
+    *Inversor de Frequ\xEAncia*.\n> * *Vantagens:* Constru\xE7\xE3o extremamente
+    robusta e simples, longa vida \xFAtil, alt\xEDssima confiabilidade e necessidade
+    quase nula de manuten\xE7\xE3o (pois a grande maioria n\xE3o utiliza escovas).
+    Podem ser ligados diretamente na tomada ou na rede industrial.\n> * *Desvantagens:*
+    Controle de velocidade complexo e caro (depende do inversor de frequ\xEAncia).
+    Geralmente possuem menor torque de partida se comparados aos motores CC de mesmo
+    tamanho.\n> * *Aplica\xE7\xF5es Pr\xE1ticas:* S\xE3o os \"cavalos de trabalho\"
+    da ind\xFAstria. Usados em grandes bombas, compressores, esteiras transportadoras,
+    ventiladores industriais e eletrodom\xE9sticos de grande porte como geladeiras
+    e m\xE1quinas de lavar."
+--- !u!65 &1622649044
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1622649041}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1, y: 1, z: 1}
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!23 &1622649045
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1622649041}
+  m_Enabled: 0
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!33 &1622649046
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1622649041}
+  m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
 --- !u!1 &1640930342
 GameObject:
   m_ObjectHideFlags: 0
@@ -11870,6 +13154,151 @@ MonoBehaviour:
   turnSpeed: 60
   horizontalInput: 0
   forwardInput: 0
+--- !u!1 &1653904310
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1653904311}
+  - component: {fileID: 1653904315}
+  - component: {fileID: 1653904314}
+  - component: {fileID: 1653904313}
+  - component: {fileID: 1653904312}
+  m_Layer: 0
+  m_Name: Collider brushless  (1)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1653904311
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1653904310}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: 0.71379244, z: -0, w: 0.7003574}
+  m_LocalPosition: {x: -2.1431642, y: 0.951, z: -6.9885445}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 743847904}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1653904312
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1653904310}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3826d43c951804445b54b19a6c55e493, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TriggerArea
+  textinfo: {fileID: 0}
+  id_Area: 
+  areaTopics: "> Contexto Principal: Motores Brushless (Motores de Corrente Cont\xEDnua
+    sem Escovas)*\n> * *Princ\xEDpio de Funcionamento:* Ao contr\xE1rio dos motores
+    DC tradicionais, n\xE3o utilizam escovas mec\xE2nicas e comutadores para inverter
+    a corrente. A comuta\xE7\xE3o \xE9 feita eletronicamente. O rotor \xE9 composto
+    por \xEDm\xE3s permanentes e o estator cont\xE9m bobinas eletromagn\xE9ticas
+    fixas.\n> * *Controle (ESC):* O funcionamento depende obrigatoriamente de um
+    controlador eletr\xF4nico de velocidade (ESC - Electronic Speed Controller).
+    O ESC monitora a posi\xE7\xE3o do rotor e ativa as bobinas corretas do estator
+    no momento exato para manter a rota\xE7\xE3o.\n> * *Vantagens:* Alta efici\xEAncia
+    energ\xE9tica, longa vida \xFAtil, aus\xEAncia de fa\xEDscas, menor ru\xEDdo
+    el\xE9trico e mec\xE2nico, opera\xE7\xE3o em altas velocidades, excelente rela\xE7\xE3o
+    torque/peso e necessidade quase nula de manuten\xE7\xE3o (devido \xE0 aus\xEAncia
+    de atrito mec\xE2nico das escovas).\n> * *Desvantagens:* Custo inicial mais elevado
+    e maior complexidade de controle (exige o ESC para funcionar).\n> * *Aplica\xE7\xF5es
+    Pr\xE1ticas:* Amplamente utilizados em projetos de alta performance que exigem
+    controle preciso e efici\xEAncia, como drones, ve\xEDculos el\xE9tricos, sistemas
+    embarcados e rob\xF3tica competitiva (como rob\xF4s de combate e automa\xE7\xE3o
+    de precis\xE3o)."
+--- !u!65 &1653904313
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1653904310}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1, y: 1, z: 1}
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!23 &1653904314
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1653904310}
+  m_Enabled: 0
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!33 &1653904315
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1653904310}
+  m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
 --- !u!1 &1662502584
 GameObject:
   m_ObjectHideFlags: 0
@@ -11912,8 +13341,12 @@ PrefabInstance:
   serializedVersion: 2
   m_Modification:
     serializedVersion: 3
-    m_TransformParent: {fileID: 806611965}
+    m_TransformParent: {fileID: 1279206088}
     m_Modifications:
+    - target: {fileID: -9078819152664265241, guid: e150cffbe6b980f4dbcaa8aef6cee416, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: e150cffbe6b980f4dbcaa8aef6cee416, type: 3}
       propertyPath: m_LocalScale.x
       value: 5
@@ -11928,15 +13361,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: e150cffbe6b980f4dbcaa8aef6cee416, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -3.3247237
+      value: 0.2
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: e150cffbe6b980f4dbcaa8aef6cee416, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.85
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: e150cffbe6b980f4dbcaa8aef6cee416, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -5.503265
+      value: 0.4
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: e150cffbe6b980f4dbcaa8aef6cee416, type: 3}
       propertyPath: m_LocalRotation.w
@@ -11966,17 +13399,57 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 321.80402
       objectReference: {fileID: 0}
+    - target: {fileID: -8513652804255986935, guid: e150cffbe6b980f4dbcaa8aef6cee416, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7772065209193048721, guid: e150cffbe6b980f4dbcaa8aef6cee416, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7309959050346891645, guid: e150cffbe6b980f4dbcaa8aef6cee416, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -5948768131791377527, guid: e150cffbe6b980f4dbcaa8aef6cee416, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -4303089591115405596, guid: e150cffbe6b980f4dbcaa8aef6cee416, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: -3966874805437911794, guid: e150cffbe6b980f4dbcaa8aef6cee416, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: cc00bee35a9d1c74cab43a943da67768, type: 2}
+    - target: {fileID: -3787795091074387532, guid: e150cffbe6b980f4dbcaa8aef6cee416, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -2209126567740800883, guid: e150cffbe6b980f4dbcaa8aef6cee416, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -1898721439877406343, guid: e150cffbe6b980f4dbcaa8aef6cee416, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: -528232452977075919, guid: e150cffbe6b980f4dbcaa8aef6cee416, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: cc00bee35a9d1c74cab43a943da67768, type: 2}
+    - target: {fileID: 308263850672180766, guid: e150cffbe6b980f4dbcaa8aef6cee416, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: e150cffbe6b980f4dbcaa8aef6cee416, type: 3}
       propertyPath: m_Name
       value: Full_Motor
+      objectReference: {fileID: 0}
+    - target: {fileID: 1385736197188518895, guid: e150cffbe6b980f4dbcaa8aef6cee416, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3580414932809987456, guid: e150cffbe6b980f4dbcaa8aef6cee416, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
@@ -11986,6 +13459,10 @@ PrefabInstance:
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: cc00bee35a9d1c74cab43a943da67768, type: 2}
+    - target: {fileID: 4366057044616437835, guid: e150cffbe6b980f4dbcaa8aef6cee416, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 6534116894832125023, guid: e150cffbe6b980f4dbcaa8aef6cee416, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
@@ -12000,6 +13477,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: e150cffbe6b980f4dbcaa8aef6cee416, type: 3}
       insertIndex: -1
       addedObject: {fileID: 2090198400}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: e150cffbe6b980f4dbcaa8aef6cee416, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2090198403}
   m_SourcePrefab: {fileID: 100100000, guid: e150cffbe6b980f4dbcaa8aef6cee416, type: 3}
 --- !u!1 &1684799102
 GameObject:
@@ -12695,6 +14175,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 11c89ae78cb386547816905366b89499, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1799954699}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 11c89ae78cb386547816905366b89499, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1799954700}
   m_SourcePrefab: {fileID: 100100000, guid: 11c89ae78cb386547816905366b89499, type: 3}
 --- !u!4 &1799954687 stripped
 Transform:
@@ -12799,6 +14282,28 @@ MonoBehaviour:
     originalLocalPos: {x: -0, y: 0, z: 0}
   explodeSpeed: 3
   explodeDistance: 0.3
+--- !u!114 &1799954700
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1799954698}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3aa0529fa3e9683499fc59f92bd924ea, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InteractableMetadata
+  objectDescription: "Motor Brushless (BLDC)\n\nConverte energia el\xE9trica em mec\xE2nica
+    usando corrente cont\xEDnua, mas sem escovas nem comutador mec\xE2nico. Tem um
+    estator fixo com bobinas e um rotor com \xEDm\xE3s permanentes.\n\nUm controlador
+    eletr\xF4nico (driver) energiza as bobinas do estator em sequ\xEAncia, criando
+    um campo magn\xE9tico girante que atrai e empurra os \xEDm\xE3s do rotor, mantendo
+    a rota\xE7\xE3o. Sensores (como sensores Hall) ou a pr\xF3pria for\xE7a contra-eletromotriz
+    ajudam o controlador a saber a posi\xE7\xE3o do rotor e sincronizar o acionamento.\n\nPor
+    eliminar o atrito e desgaste das escovas, \xE9 mais eficiente, silencioso e dur\xE1vel
+    que o motor CC convencional, exigindo pouca manuten\xE7\xE3o. Muito usado em
+    drones, ve\xEDculos el\xE9tricos, HDs, ventiladores e equipamentos de precis\xE3o."
 --- !u!4 &1805951490 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 5983423065155944732, guid: 11c89ae78cb386547816905366b89499, type: 3}
@@ -13066,118 +14571,6 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1838808901}
-  m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
---- !u!1 &1861897894
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1861897895}
-  - component: {fileID: 1861897898}
-  - component: {fileID: 1861897897}
-  - component: {fileID: 1861897896}
-  m_Layer: 0
-  m_Name: Cube (2)
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &1861897895
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1861897894}
-  serializedVersion: 2
-  m_LocalRotation: {x: -0, y: 0.00000010430813, z: -0, w: 1}
-  m_LocalPosition: {x: -3.2247238, y: 0, z: 9.0718155}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 546174081}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!65 &1861897896
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1861897894}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 1, y: 1, z: 1}
-  m_Center: {x: 0, y: 0, z: 0}
---- !u!23 &1861897897
-MeshRenderer:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1861897894}
-  m_Enabled: 1
-  m_CastShadows: 1
-  m_ReceiveShadows: 1
-  m_DynamicOccludee: 1
-  m_StaticShadowCaster: 0
-  m_MotionVectors: 1
-  m_LightProbeUsage: 1
-  m_ReflectionProbeUsage: 1
-  m_RayTracingMode: 2
-  m_RayTraceProcedural: 0
-  m_RayTracingAccelStructBuildFlagsOverride: 0
-  m_RayTracingAccelStructBuildFlags: 1
-  m_SmallMeshCulling: 1
-  m_ForceMeshLod: -1
-  m_MeshLodSelectionBias: 0
-  m_RenderingLayerMask: 1
-  m_RendererPriority: 0
-  m_Materials:
-  - {fileID: 2100000, guid: 0799c0fca43b43549b92dbbb57355b63, type: 2}
-  m_StaticBatchInfo:
-    firstSubMesh: 0
-    subMeshCount: 0
-  m_StaticBatchRoot: {fileID: 0}
-  m_ProbeAnchor: {fileID: 0}
-  m_LightProbeVolumeOverride: {fileID: 0}
-  m_ScaleInLightmap: 1
-  m_ReceiveGI: 1
-  m_PreserveUVs: 0
-  m_IgnoreNormalsForChartDetection: 0
-  m_ImportantGI: 0
-  m_StitchLightmapSeams: 1
-  m_SelectedEditorRenderState: 3
-  m_MinimumChartSize: 4
-  m_AutoUVMaxDistance: 0.5
-  m_AutoUVMaxAngle: 89
-  m_LightmapParameters: {fileID: 0}
-  m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
-  m_SortingOrder: 0
-  m_MaskInteraction: 0
-  m_AdditionalVertexStreams: {fileID: 0}
---- !u!33 &1861897898
-MeshFilter:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1861897894}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
 --- !u!1 &1869991425
 GameObject:
@@ -14786,13 +16179,43 @@ PrefabInstance:
     m_RemovedGameObjects:
     - {fileID: -2845779275431937956, guid: 1fe10ad038958de4396a3c2cd6cfdc7e, type: 3}
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 1fe10ad038958de4396a3c2cd6cfdc7e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2007740665}
   m_SourcePrefab: {fileID: 100100000, guid: 1fe10ad038958de4396a3c2cd6cfdc7e, type: 3}
 --- !u!4 &2007740663 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 1fe10ad038958de4396a3c2cd6cfdc7e, type: 3}
   m_PrefabInstance: {fileID: 2007740662}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &2007740664 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 1fe10ad038958de4396a3c2cd6cfdc7e, type: 3}
+  m_PrefabInstance: {fileID: 2007740662}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &2007740665
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2007740664}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3aa0529fa3e9683499fc59f92bd924ea, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InteractableMetadata
+  objectDescription: "Motor de Corrente Cont\xEDnua (CC) com Escovas\n\nConverte
+    energia el\xE9trica em mec\xE2nica usando corrente cont\xEDnua. Tem um estator
+    fixo (\xEDm\xE3s ou bobinas de campo) e um rotor m\xF3vel, que gira pela intera\xE7\xE3o
+    entre os campos magn\xE9ticos.\n\nPara manter a rota\xE7\xE3o, um comutador (contatos
+    rotativos no eixo) e escovas (contatos fixos de carv\xE3o/grafite) invertem periodicamente
+    o sentido da corrente nas bobinas do rotor \u2014 isso garante que a for\xE7a
+    sempre empurre o eixo na mesma dire\xE7\xE3o.\n\n\xC9 simples, barato e f\xE1cil
+    de controlar, mas as escovas se desgastam com o tempo e geram atrito/fa\xEDsca,
+    exigindo manuten\xE7\xE3o. Muito usado em ferramentas el\xE9tricas, brinquedos
+    e pequenos eletrodom\xE9sticos."
 --- !u!4 &2028054910 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -1898721439877406343, guid: e150cffbe6b980f4dbcaa8aef6cee416, type: 3}
@@ -15156,6 +16579,28 @@ Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: e150cffbe6b980f4dbcaa8aef6cee416, type: 3}
   m_PrefabInstance: {fileID: 1681903579}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &2090198403
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2090198399}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3aa0529fa3e9683499fc59f92bd924ea, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InteractableMetadata
+  objectDescription: "Converte energia el\xE9trica em mec\xE2nica usando corrente
+    alternada. Tem um estator fixo, onde bobinas energizadas em CA criam um campo
+    magn\xE9tico girante, e um rotor, que gira acompanhando esse campo.\n\nNos motores
+    de indu\xE7\xE3o (os mais comuns), o rotor n\xE3o precisa de conex\xE3o el\xE9trica
+    direta \u2014 a corrente \xE9 induzida nele pelo pr\xF3prio campo girante do
+    estator, o que dispensa escovas e comutador, tornando o motor mais robusto e
+    de baixa manuten\xE7\xE3o.\n\nCostuma ser mais eficiente e duradouro que motores
+    CC com escovas, sendo amplamente usado em bombas, compressores, ventiladores
+    industriais e equipamentos de grande porte, geralmente ligados diretamente \xE0
+    rede el\xE9trica."
 --- !u!1 &2100987006
 GameObject:
   m_ObjectHideFlags: 0
